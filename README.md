@@ -1,6 +1,12 @@
-# لوحة إدارة Khaled Ahmed
+<p align="center">
+  <img src="poster.png" alt="لوحة إدارة Khaled Ahmed: نشر المقالات والإعلانات، المستخدمون والدعم، الباقات والاشتراكات وتحديثات الأندرويد." width="100%">
+</p>
 
 <div dir="rtl">
+
+# لوحة إدارة Khaled Ahmed
+
+**نشر المقالات والإعلانات، المستخدمون والدعم، الباقات والاشتراكات وتحديثات الأندرويد.**
 
 لوحة التحكم في محتوى موقع خالد أحمد وتطبيقاته.
 
@@ -34,6 +40,5 @@ npx serve .
 ## مشاريع مرتبطة
 
 - [khaledahmed](https://github.com/khaledahmed34567/khaledahmed): الموقع
-- [louda](https://github.com/khaledahmed34567/louda): لوحة أقدم
 
 </div>
